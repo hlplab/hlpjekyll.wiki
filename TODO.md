@@ -9,9 +9,9 @@
 - [ ] Consistent font size and weight for paragraphs and lists
 - [ ] More space above headings
 - [ ] In sidebar - play with current page link color. Inverse?
-- [ ] More context on news page
+- [x] More context on news page
 - [ ] Ask Kodi about press releases to add to news page
-- [ ] Add sidebar to news page
+- [x] Add sidenav to news page
 - [ ] Move lab wiki to bottom of side menu
 - [ ] Visitors -> Visiting Scholars
 - [ ] Reduce padding (margin?) for subnav (i.e. make list items closer together)
