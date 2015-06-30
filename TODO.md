@@ -1,7 +1,7 @@
 - [x] "Video presentations" -> "Recorded Presentations"
 - [ ] Add date to research statement
 - [x] Delete old research statement stuff
-- [ ] Remove redundant subheads
+- [x] Remove redundant subheads
 - [x] Photos smaller - 80%
 - [ ] Make side menu lists match top menu
 - [x] Remove "Ongoing Projects"
