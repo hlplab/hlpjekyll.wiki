@@ -12,8 +12,8 @@
 - [x] More context on news page
 - [ ] Ask Kodi about press releases to add to news page
 - [x] Add sidenav to news page
-- [ ] Move lab wiki to bottom of side menu
-- [ ] Visitors -> Visiting Scholars
+- [x] Move lab wiki to bottom of side menu
+- [x] Visitors -> Visiting Scholars
 - [ ] Reduce padding (margin?) for subnav (i.e. make list items closer together)
 - [x] Reduce pic size even more for alumni (100px)
 - [x] sub menu on alumni page
