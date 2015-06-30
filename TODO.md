@@ -1,10 +1,10 @@
-- [ ] "Video presentations" -> "Recorded Presentations"
+- [x] "Video presentations" -> "Recorded Presentations"
 - [ ] Add date to research statement
-- [ ] Delete old research statement stuff
+- [x] Delete old research statement stuff
 - [ ] Remove redundant subheads
 - [x] Photos smaller - 80%
 - [ ] Make side menu lists match top menu
-- [ ] Remove "Ongoing Projects"
+- [x] Remove "Ongoing Projects"
 - [ ] On Funding page - figure how to do anchor target with Markdown for "ugrads"
 - [ ] Consistent font size and weight for paragraphs and lists
 - [ ] More space above headings
@@ -18,4 +18,4 @@
 - [ ] Reduce pic size even more for alumni (100px)
 - [ ] sub menu on alumni page
 - [ ] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
-- [ ] sidenav on collaborators    
+- [x] sidenav on collaborators    
