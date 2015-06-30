@@ -15,7 +15,7 @@
 - [ ] Move lab wiki to bottom of side menu
 - [ ] Visitors -> Visiting Scholars
 - [ ] Reduce padding (margin?) for subnav (i.e. make list items closer together)
-- [ ] Reduce pic size even more for alumni (100px)
-- [ ] sub menu on alumni page
-- [ ] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
+- [x] Reduce pic size even more for alumni (100px)
+- [x] sub menu on alumni page
+- [x] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
 - [x] sidenav on collaborators    
