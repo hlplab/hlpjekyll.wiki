@@ -5,7 +5,7 @@
 - [x] Photos smaller - 80%
 - [ ] Make side menu lists match top menu
 - [x] Remove "Ongoing Projects"
-- [ ] On Funding page - figure how to do anchor target with Markdown for "ugrads"
+- [x] On Funding page - figure how to do anchor target with Markdown for "ugrads"
 - [ ] Consistent font size and weight for paragraphs and lists
 - [ ] More space above headings
 - [ ] In sidebar - play with current page link color. Inverse?
