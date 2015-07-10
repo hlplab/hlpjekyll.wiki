@@ -18,4 +18,5 @@
 - [x] Reduce pic size even more for alumni (100px)
 - [x] sub menu on alumni page
 - [x] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
-- [x] sidenav on collaborators    
+- [x] sidenav on collaborators
+- [ ] Figure out how to deal with Jekyll Scholar and Octopress Quote Tag both having {% quote %}
