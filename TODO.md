@@ -3,7 +3,7 @@
 - [x] Delete old research statement stuff
 - [x] Remove redundant subheads
 - [x] Photos smaller - 80%
-- [ ] Make side menu lists match top menu
+- [x] Make side menu lists match top menu
 - [x] Remove "Ongoing Projects"
 - [x] On Funding page - figure how to do anchor target with Markdown for "ugrads"
 - [ ] Consistent font size and weight for paragraphs and lists
