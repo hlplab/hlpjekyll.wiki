@@ -6,15 +6,15 @@
 - [x] Make side menu lists match top menu
 - [x] Remove "Ongoing Projects"
 - [x] On Funding page - figure how to do anchor target with Markdown for "ugrads"
-- [ ] Consistent font size and weight for paragraphs and lists
-- [ ] More space above headings
+- [x] Consistent font size and weight for paragraphs and lists
+- [x] More space above headings
 - [ ] In sidebar - play with current page link color. Inverse?
 - [x] More context on news page
 - [ ] Ask Kodi about press releases to add to news page
 - [x] Add sidenav to news page
 - [x] Move lab wiki to bottom of side menu
 - [x] Visitors -> Visiting Scholars
-- [ ] Reduce padding (margin?) for subnav (i.e. make list items closer together)
+- [x] Reduce padding (margin?) for subnav (i.e. make list items closer together)
 - [x] Reduce pic size even more for alumni (100px)
 - [x] sub menu on alumni page
 - [x] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
