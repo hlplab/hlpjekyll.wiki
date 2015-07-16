@@ -1,5 +1,5 @@
 - [x] "Video presentations" -> "Recorded Presentations"
-- [ ] Add date to research statement
+- [x] Add date to research statement
 - [x] Delete old research statement stuff
 - [x] Remove redundant subheads
 - [x] Photos smaller - 80%
