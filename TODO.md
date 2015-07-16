@@ -10,7 +10,7 @@
 - [x] More space above headings
 - [ ] In sidebar - play with current page link color. Inverse?
 - [x] More context on news page
-- [ ] Ask Kodi about press releases to add to news page
+- [x] Ask Kodi about press releases to add to news page
 - [x] Add sidenav to news page
 - [x] Move lab wiki to bottom of side menu
 - [x] Visitors -> Visiting Scholars
