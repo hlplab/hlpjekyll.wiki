@@ -26,3 +26,13 @@
 - [ ] the side menu doesn't seem to be floating. so once on has jumped 'down' a page, one has to scroll all the way up again.
 - [ ] top menu still doesn't match with navbar side menus
 - [ ] currently nothing signals in which TOP menu one is. there's not heading and the top menu isn't highlighted. that definitely needs to change.
+- [x] the calendar page doesn't need the empty side space (it currently looks really weird).
+- [ ] contact page doesn't have side padding as other pages. additionally headings are not aligned horizontally (see "Location")
+- [ ] photo with Florian and Katrina: caption should say (note multiple changes) ... during fieldwork in the Yucatan ...
+- bug
+ - [ ] Esteban about a graph that shows the distribution (density plot) of VOT values for his different feedback and contextual conditions.
+ - [ ] Dave the graph that shows adaptation to repeated exposure of the same acoustic stimulus (the four conditions from kleinschmidt and jaeger 2012)
+ - [ ] look at the blog for some cool plots
+ - [ ] Masha's plots showing a trade-off between effort and uncertainty (from her cognitive science paper).
+ - [ ] Kodi about one of his alignment graphs.
+ - [ ] Kodi about his graph about normalization (and the figure caption).
