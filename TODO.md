@@ -8,7 +8,7 @@
 - [x] On Funding page - figure how to do anchor target with Markdown for "ugrads"
 - [x] Consistent font size and weight for paragraphs and lists
 - [x] More space above headings
-- [ ] In sidebar - play with current page link color. Inverse?
+- [ ] In sidebar - play with current page link color. Inverse? The current color inverse (some sort of blue) looks weird. I had thought it would be red background (the font color prior to clicking) + white font. can we do that? (same for while one is hovering over those items)
 - [x] More context on news page
 - [x] Ask Kodi about press releases to add to news page
 - [x] Add sidenav to news page
@@ -20,3 +20,9 @@
 - [x] Reduce padding (margin?) for alumni page (i.e. make list items closer together)
 - [x] sidenav on collaborators
 - [ ] Figure out how to deal with Jekyll Scholar and Octopress Quote Tag both having {% quote %}
+- [ ] "how are we funded" doesn't highlight. instead it highlights "research statement".
+- [ ] there are no subheading in the side menu (e.g., for "how are we funded" and for "research statement" there are subsections that should be anchored, corresponding to subsection links in the left nav bar).
+   - for the research statement this subsection anchors could be "intro", "prediction and uncertainty", "learning and generalizing" [lack of invariance], "communication and ideal speakers", "method, database, and stats development"
+- [ ] the side menu doesn't seem to be floating. so once on has jumped 'down' a page, one has to scroll all the way up again.
+- [ ] top menu still doesn't match with navbar side menus
+- [ ] currently nothing signals in which TOP menu one is. there's not heading and the top menu isn't highlighted. that definitely needs to change.
