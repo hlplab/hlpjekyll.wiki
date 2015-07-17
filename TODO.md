@@ -8,7 +8,7 @@
 - [x] On Funding page - figure how to do anchor target with Markdown for "ugrads"
 - [x] Consistent font size and weight for paragraphs and lists
 - [x] More space above headings
-- [ ] In sidebar - play with current page link color. Inverse? The current color inverse (some sort of blue) looks weird. I had thought it would be red background (the font color prior to clicking) + white font. can we do that? (same for while one is hovering over those items)
+- [x] In sidebar - play with current page link color. Inverse? The current color inverse (some sort of blue) looks weird. I had thought it would be red background (the font color prior to clicking) + white font. can we do that? (same for while one is hovering over those items)
 - [x] More context on news page
 - [x] Ask Kodi about press releases to add to news page
 - [x] Add sidenav to news page
