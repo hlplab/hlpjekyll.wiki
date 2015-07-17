@@ -21,7 +21,7 @@
 - [x] sidenav on collaborators
 - [ ] Figure out how to deal with Jekyll Scholar and Octopress Quote Tag both having {% quote %}
 - [x] "how are we funded" doesn't highlight. instead it highlights "research statement".
-- [ ] there are no subheading in the side menu (e.g., for "how are we funded" and for "research statement" there are subsections that should be anchored, corresponding to subsection links in the left nav bar).
+- [x] there are no subheading in the side menu (e.g., for "how are we funded" and for "research statement" there are subsections that should be anchored, corresponding to subsection links in the left nav bar).
    - for the research statement this subsection anchors could be "intro", "prediction and uncertainty", "learning and generalizing" [lack of invariance], "communication and ideal speakers", "method, database, and stats development"
 - [ ] the side menu doesn't seem to be floating. so once on has jumped 'down' a page, one has to scroll all the way up again.
 - [ ] top menu still doesn't match with navbar side menus
