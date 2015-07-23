@@ -27,7 +27,7 @@
 - [ ] top menu still doesn't match with navbar side menus
 - [ ] currently nothing signals in which TOP menu one is. there's not heading and the top menu isn't highlighted. that definitely needs to change.
 - [x] the calendar page doesn't need the empty side space (it currently looks really weird).
-- [ ] contact page doesn't have side padding as other pages. additionally headings are not aligned horizontally (see "Location")
+- [x] contact page doesn't have side padding as other pages. additionally headings are not aligned horizontally (see "Location")
 - [ ] photo with Florian and Katrina: caption should say (note multiple changes) ... during fieldwork in the Yucatan ...
 - bug
  - [ ] Esteban about a graph that shows the distribution (density plot) of VOT values for his different feedback and contextual conditions.
