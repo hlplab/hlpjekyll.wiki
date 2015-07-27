@@ -25,7 +25,7 @@
    - for the research statement this subsection anchors could be "intro", "prediction and uncertainty", "learning and generalizing" [lack of invariance], "communication and ideal speakers", "method, database, and stats development"
 - [x] the side menu doesn't seem to be floating. so once on has jumped 'down' a page, one has to scroll all the way up again.
 - [ ] top menu still doesn't match with navbar side menus
-- [ ] currently nothing signals in which TOP menu one is. there's not heading and the top menu isn't highlighted. that definitely needs to change.
+- [x] currently nothing signals in which TOP menu one is. there's not heading and the top menu isn't highlighted. that definitely needs to change.
 - [x] the calendar page doesn't need the empty side space (it currently looks really weird).
 - [x] contact page doesn't have side padding as other pages. additionally headings are not aligned horizontally (see "Location")
 - [x] photo with Florian and Katrina: caption should say (note multiple changes) ... during fieldwork in the Yucatan ...
